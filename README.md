@@ -42,12 +42,36 @@ Render the result to the HTML template.
 Publish the website in Localhost.
 
 ## PROGRAM:
+```
+<html>
+    <head>
+        <title>webpage</title>
+    </head>
+    <body style="background-color: darkgoldenrod;">
+        <h1 align="center">CHURN RATE CALCULATOR</h1>
+    <h2 align="center">MIRA ARAVINDH K L (26010565)</h2>
+        <form method="POST">
+            {%csrf_token%}
+            <label>initcust</label>
+            <input type="text" name="inital" value="{{h}}"></input> <br></br>
+            <label>custlost</label>
+            <input type="text" name="lost" value="{{a}}"></input> <br></br>
+            <input type="submit" value="calculate"> </input> <br></br>
+            <label>custrate</label>
+            <input type="text" value={{ChurnRate}}></input>
+
+        </form>
+     </body>
+</html>
+```
 
 
 ## OUTPUT - SERVER SIDE:
+<img width="1920" height="1080" alt="Screenshot 2026-11-20 142358" src="https://github.com/user-attachments/assets/644e1ba6-4288-41f9-b24a-7b617161f3d3" />
 
 
 ## OUTPUT - WEBPAGE:
+<img width="1920" height="1080" alt="Screenshot 2026-11-20 142221" src="https://github.com/user-attachments/assets/e81bb44d-866d-4179-a538-4e3836a169da" />
 
 
 ## RESULT:
